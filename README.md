@@ -63,6 +63,10 @@ Lisäksi projektin tuotantoversion rakentaminen on tarkistettu komennolla `npm r
 
 Demo on toteutettu rajattuna kokonaisuutena, joten kaikkia oikean työvuorosuunnittelujärjestelmän ominaisuuksia ei ole sisällytetty siihen. 
 
+### Huomio demon käytöstä
+
+Demo käyttää esimerkkidataa, ja käyttäjän tekemät muutokset tallentuvat ainoastaan sovelluksen muistissa. Tietoja ei tallenneta tietokantaan tai selaimen pysyvään tallennustilaan. Sivun päivittäminen (refresh) tai selaimen uudelleenlataaminen palauttaa sovelluksen alkuperäiseen esimerkkitilaan. Myös tehdyt muutokset ja tapahtumaloki nollautuvat.
+
 Mahdollisia jatkokehityskohteita olisivat esimerkiksi:
 
 - Tietokannan ja palvelinpuolen toteutus.
@@ -71,10 +75,6 @@ Mahdollisia jatkokehityskohteita olisivat esimerkiksi:
 - Työntekijöiden omat näkymät ja käyttöoikeudet.
 - Työvuorojen suunnittelu useammalle päivälle.
 - Poissaolojen ja työvuoromuutosten ilmoitukset.
-
-### Huomio demon käytöstä
-
-Demo käyttää esimerkkidataa, ja käyttäjän tekemät muutokset tallentuvat ainoastaan sovelluksen muistissa. Tietoja ei tallenneta tietokantaan tai selaimen pysyvään tallennustilaan. Sivun päivittäminen (refresh) tai selaimen uudelleenlataaminen palauttaa sovelluksen alkuperäiseen esimerkkitilaan. Myös tehdyt muutokset ja tapahtumaloki nollautuvat.
 
 ## 7. Sovelluksen käynnistäminen paikallisesti
 
